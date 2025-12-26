@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+
+# Data and outputs
+data/
+output/
+*.csv
+*.json
+*.jsonl
